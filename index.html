@@ -1,177 +1,87 @@
-!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="sw">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>SokoLink Tanzania</title>
-
-    <style>
-
-        body {
-
-            margin: 0;
-
-            font-family: Arial, sans-serif;
-
-            background: #f4f6f8;
-
-        }
-
-        header {
-
-            background: #087443;
-
-            color: white;
-
-            padding: 25px 15px;
-
-            text-align: center;
-
-        }
-
-        header h1 {
-
-            margin: 0;
-
-            font-size: 28px;
-
-        }
-
-        .search {
-
-            padding: 20px;
-
-            text-align: center;
-
-        }
-
-        input {
-
-            width: 85%;
-
-            padding: 14px;
-
-            border: 1px solid #ddd;
-
-            border-radius: 8px;
-
-            font-size: 16px;
-
-        }
-
-        .welcome {
-
-            background: white;
-
-            margin: 15px;
-
-            padding: 20px;
-
-            border-radius: 10px;
-
-            text-align: center;
-
-        }
-
-        .welcome h2 {
-
-            color: #087443;
-
-        }
-
-        .products {
-
-            display: grid;
-
-            grid-template-columns: 1fr 1fr;
-
-            gap: 12px;
-
-            padding: 15px;
-
-        }
-
-        .product {
-
-            background: white;
-
-            padding: 20px 10px;
-
-            border-radius: 10px;
-
-            text-align: center;
-
-        }
-
-        footer {
-
-            background: #087443;
-
-            color: white;
-
-            text-align: center;
-
-            padding: 20px;
-
-            margin-top: 20px;
-
-        }
-
-    </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SokoLink Tanzania</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f8f5;color:#222}
+header{background:#07883e;color:white;padding:18px;text-align:center}
+header h1{margin:0;font-size:27px}
+header p{margin:6px 0 0}
+nav{background:white;padding:12px;display:flex;justify-content:space-around;gap:8px;flex-wrap:wrap}
+nav a{color:#07883e;text-decoration:none;font-weight:bold}
+.container{padding:15px;max-width:900px;margin:auto}
+.search{display:flex;gap:7px;margin:15px 0}
+input,select{padding:13px;border:1px solid #ddd;border-radius:8px;width:100%;font-size:15px}
+button{background:#07883e;color:white;border:0;padding:12px 17px;border-radius:8px;font-weight:bold}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.category{background:white;padding:16px 5px;text-align:center;border-radius:10px}
+.category span{font-size:25px}
+h2{color:#07883e;font-size:20px}
+.products{background:white;padding:18px;border-radius:10px;text-align:center;margin-top:15px}
+.form{background:white;padding:17px;border-radius:10px;margin-top:20px}
+.form input,.form select{margin-bottom:12px}
+footer{background:#075b2c;color:white;text-align:center;padding:20px;margin-top:30px}
+</style>
 </head>
-
 <body>
 
 <header>
-
-    <h1>SokoLink Tanzania</h1>
-
-    <p>Soko lako, biashara yako, mafanikio yako!</p>
-
+<h1>🛒 SokoLink Tanzania</h1>
+<p>Nunua na Uza kwa Urahisi Tanzania Nzima</p>
 </header>
 
+<nav>
+<a href="#home">Nyumbani</a>
+<a href="#categories">Bidhaa</a>
+<a href="#sell">Uza Bidhaa</a>
+<a href="#contact">Mawasiliano</a>
+</nav>
+
+<div class="container" id="home">
+<h2>Karibu SokoLink Tanzania</h2>
+<p>Soko moja la bidhaa mbalimbali Tanzania nzima.</p>
+
 <div class="search">
-
-    <input type="search" placeholder="Tafuta bidhaa au huduma...">
-
+<input type="search" placeholder="Tafuta bidhaa unayotaka...">
+<button>Tafuta</button>
 </div>
 
-<div class="welcome">
-
-    <h2>Karibu SokoLink Tanzania</h2>
-
-    <p>Jukwaa la kuunganisha wanunuzi na wauzaji Tanzania.</p>
-
+<h2 id="categories">Makundi ya Bidhaa</h2>
+<div class="categories">
+<div class="category"><span>👕</span><br>Nguo</div>
+<div class="category"><span>👟</span><br>Viatu</div>
+<div class="category"><span>📱</span><br>Simu</div>
+<div class="category"><span>🛋️</span><br>Samani</div>
+<div class="category"><span>🏠</span><br>Nyumbani</div>
+<div class="category"><span>📦</span><br>Bidhaa Nyingine</div>
 </div>
 
 <div class="products">
-
-    <div class="product">📱<h3>Simu</h3></div>
-
-    <div class="product">👕<h3>Mavazi</h3></div>
-
-    <div class="product">🪑<h3>Samani</h3></div>
-
-    <div class="product">🚗<h3>Magari</h3></div>
-
-    <div class="product">🏠<h3>Nyumba</h3></div>
-
-    <div class="product">💻<h3>Elektroniki</h3></div>
-
+<h2>Bidhaa Zinazouzwa</h2>
+<p>Bidhaa mpya zitaonekana hapa baada ya kuunganishwa na mfumo wa wauzaji.</p>
 </div>
 
-<footer>
+<div class="form" id="sell">
+<h2>Uza Bidhaa Yako</h2>
+<input type="text" placeholder="Jina la bidhaa">
+<input type="number" placeholder="Bei kwa TSh">
+<input type="text" placeholder="Mahali ulipo">
+<input type="tel" placeholder="Namba ya simu">
+<input type="file" accept="image/*" multiple>
+<button type="button">Weka Bidhaa</button>
+<p>Usajili na kuweka bidhaa vitakuwa bure katika kipindi cha uzinduzi.</p>
+</div>
+</div>
 
-    <p>© 2026 SokoLink Tanzania</p>
-
+<footer id="contact">
+<h3>SokoLink Tanzania</h3>
+<p>Nunua. Uza. Unganisha Tanzania.</p>
+<p>© 2026 SokoLink Tanzania</p>
 </footer>
 
 </body>
-
 </html>
